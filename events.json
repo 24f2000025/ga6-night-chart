@@ -1,5 +1,13 @@
 [
  {
+  "id": "1797456752456-actions",
+  "t": "2026-12-16T21:32:32Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 3/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
+ },
+ {
   "id": "1797456806405-actions",
   "t": "2026-12-16T21:33:26Z",
   "host": "actions",
@@ -464,19 +472,11 @@
   "text": "Full mark recorded (score 1). Watcher stopped."
  },
  {
-  "id": "1797636223521-actions",
-  "t": "2026-12-18T23:23:43Z",
+  "id": "1797636283352-actions",
+  "t": "2026-12-18T23:24:43Z",
   "host": "actions",
   "level": "warn",
   "kind": "takeover",
   "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
- },
- {
-  "id": "1797636226570-actions",
-  "t": "2026-12-18T23:23:46Z",
-  "host": "actions",
-  "level": "success",
-  "kind": "done",
-  "text": "Full mark recorded (score 1). Watcher stopped."
  }
 ]
