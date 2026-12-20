@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797780889533-actions",
-  "t": "2026-12-20T15:34:49Z",
-  "host": "actions",
-  "level": "warn",
-  "kind": "takeover",
-  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
- },
- {
   "id": "1797780892812-actions",
   "t": "2026-12-20T15:34:52Z",
   "host": "actions",
@@ -478,5 +470,13 @@
   "level": "warn",
   "kind": "takeover",
   "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
+ },
+ {
+  "id": "1797786767987-actions",
+  "t": "2026-12-20T17:12:47Z",
+  "host": "actions",
+  "level": "success",
+  "kind": "done",
+  "text": "Full mark recorded (score 1). Watcher stopped."
  }
 ]
